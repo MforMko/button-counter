@@ -1,0 +1,48 @@
+body {
+  background-color: #323030;
+  color: #eeebeb;
+  font-family: "Roboto", sans-serif;
+  font-weight: 800;
+}
+
+footer {
+  align-items: center;
+  justify-items: center;
+}
+
+#decrement,
+#increment {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#message {
+  font-size: 24px;
+  margin: 20px;
+}
+
+#bonus {
+  font-size: 24px;
+  border-radius: 5px;
+}
+
+#reset {
+  font-size: 24px;
+  border-radius: 5px;
+  margin: 10px 20px;
+}
